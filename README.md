@@ -54,11 +54,6 @@ git clone https://github.com/zeyan-ai/universal-knowledge-cards.git `
 
 ![小学英语知识卡片](assets/examples/english-vocabulary-card.jpg)
 
-### 创业社群知识导图
-
-把社群定位和五个核心模块整理成中央主视觉、云朵节点与环形箭头组成的知识导图。
-
-![生财有术知识导图](assets/examples/shengcai-map-card.jpg)
 
 ## 适合谁
 
