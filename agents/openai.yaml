@@ -1,0 +1,7 @@
+interface:
+  display_name: "知识卡片：让任何知识变成手绘图"
+  short_description: "粘贴知识内容，智能分图并生成统一风格的竖版知识卡片"
+  default_prompt: "使用 $universal-knowledge-cards 把我粘贴的知识内容按选定风格制作成多张知识卡片。"
+
+policy:
+  allow_implicit_invocation: true
